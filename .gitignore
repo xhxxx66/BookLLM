@@ -1,0 +1,27 @@
+node_modules/
+dist/
+uploads/
+output/
+data/
+.env
+
+# Test files
+test-*.txt
+test-*.pdf
+*.log
+
+# Personal files
+*面试题.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+*.tsbuildinfo
